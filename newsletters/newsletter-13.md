@@ -5,6 +5,11 @@ permalink: /newsletters/newsletter-13/
 ---
 
 # Newsletter N° 13
+editada 31/10/2026
+
+### Fé de erratas
+
+En la sección "Qué es la Ley Ema y por qué importa" de esta edición escribí que "a nivel nacional, el proyecto homólogo —presentado por la diputada Mayra Mendoza— obtuvo media sanción en Diputados el 31/8 y aguarda tratamiento en el Senado", y al cierre prometí cubrir "el debut del Senado nacional con la Ley Ema". Error de cámara: el proyecto de Mayra Mendoza es **provincial, no nacional** —Mendoza es diputada de la provincia de Buenos Aires (hoy intendenta de Quilmes en licencia)— y la media sanción fue de la Cámara de Diputados bonaerense (del 26/8, según el Senado provincial, no del 31/8). El Senado que lo trató es el bonaerense, que lo aprobó con modificaciones el 6/10; el 20/10 Diputados aceptó las modificaciones y el proyecto se convirtió en ley. A nivel nacional, el texto homólogo no debutó en ningún Senado: según su autora, la senadora bonaerense Mónica Macha, pasó por dos comisiones de la Cámara de Diputados de la Nación y está detenido en la comisión de Presupuesto. Perdón por la confusión. La cobertura completa está en la newsletter N° 14.
 
 ## La ola de desnudos falsos con IA llegó a Rosario: el caso del Verbo Encarnado y la primera prueba de la Ley Ema
 
