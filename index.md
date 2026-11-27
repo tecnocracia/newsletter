@@ -11,6 +11,7 @@ Newsletter semanal de la sociedad tecnocráticas.
 
 De la más reciente a la más antigua:
 
+- [Newsletter N° 15 — 43 en contra, 28 a favor: el Senado frenó el debate sobre los deepfakes sexuales y las provincias siguen legislando solas]({{ "newsletters/newsletter-15/" | relative_url }})
 - [Newsletter N° 14 — Una semana, una ley: la Ley Ema ya rige en la provincia de Buenos Aires, el Ministerio santafesino dio la cara por el Verbo Encarnado y en Concordia ya hay denuncias formales]({{ "newsletters/newsletter-14/" | relative_url }})
 - [Newsletter N° 13 — La ola de desnudos falsos con IA llegó a Rosario: el caso del Verbo Encarnado y la primera prueba de la Ley Ema]({{ "newsletters/newsletter-13/" | relative_url }})
 - [Newsletter N° 12 — Un mes después del Modelo Lomas: la ola de desnudos falsos con IA ya llegó a más escuelas, al Congreso y a un Código de Faltas]({{ "newsletters/newsletter-12/" | relative_url }})
